@@ -8,6 +8,10 @@ Data structures and algorithms implemented in Go.
 
 ## Index
 
+### Algorithms
+
+- [Merge Sort](./algorithm/sort/mergesort)
+
 ### Data Structures
 
 - [HashSet](./structure/hashset)
